@@ -1,0 +1,11 @@
+datasets
+scikit-learn
+pandas
+numpy
+scipy
+matplotlib
+torch
+transformers
+emoji          # BERTweet tokenizer normalization
+bitsandbytes   # 4-bit LLM loading
+accelerate
