@@ -134,7 +134,7 @@ def plot_macro_f1(df):
     present = [f for f in FAMILIES if f in set(df["family"])]
     handles = [plt.Rectangle((0, 0), 1, 1, color=FAMILY_COLOR[f]) for f in present]
     ax.legend(handles, [FAMILY_LABEL[f] for f in present], frameon=False, fontsize=8.5,
-              loc="lower right", labelcolor=TEXT)
+              loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=len(present), labelcolor=TEXT)
     fig.tight_layout()
     fig.savefig(os.path.join(RESULTS_DIR, "macro_f1.png"), dpi=200)
     plt.close(fig)
