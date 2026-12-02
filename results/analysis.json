@@ -41,6 +41,14 @@
     "irony_share_unstable": 0.2549800796812749,
     "irony_share_stable": 0.648936170212766,
     "supervised_error_rates": {
+      "logreg": {
+        "error_on_unstable": 0.3804780876494024,
+        "error_on_stable": 0.3546099290780142
+      },
+      "distilbert": {
+        "error_on_unstable": 0.37250996015936255,
+        "error_on_stable": 0.25886524822695034
+      },
       "bertweet": {
         "error_on_unstable": 0.20916334661354583,
         "error_on_stable": 0.1276595744680851
