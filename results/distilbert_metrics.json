@@ -1,0 +1,23 @@
+{
+  "accuracy": 0.6683673469387755,
+  "macro_f1": 0.6646993413737063,
+  "precision_irony": 0.5652173913043478,
+  "recall_irony": 0.7106109324758842,
+  "f1_irony": 0.6296296296296297,
+  "precision_non_irony": 0.7709923664122137,
+  "recall_non_irony": 0.6405919661733616,
+  "f1_non_irony": 0.6997690531177829,
+  "compliance": 1.0,
+  "confusion_matrix": [
+    [
+      303,
+      170
+    ],
+    [
+      90,
+      221
+    ]
+  ],
+  "n": 784,
+  "run": "distilbert"
+}
