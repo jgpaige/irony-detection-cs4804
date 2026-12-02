@@ -1,0 +1,29 @@
+{
+  "accuracy": 0.5191326530612245,
+  "macro_f1": 0.4867280033840947,
+  "precision_irony": 0.45252225519287836,
+  "recall_irony": 0.9807073954983923,
+  "f1_irony": 0.6192893401015228,
+  "precision_non_irony": 0.9902912621359223,
+  "recall_non_irony": 0.2156448202959831,
+  "f1_non_irony": 0.3541666666666667,
+  "compliance": 0.9910714285714286,
+  "confusion_matrix": [
+    [
+      102,
+      369
+    ],
+    [
+      1,
+      305
+    ]
+  ],
+  "n": 784,
+  "run": "llm_few_shot_v2",
+  "approach": "LLM (few_shot, wording 2)",
+  "model": "unsloth/Meta-Llama-3.1-8B-Instruct",
+  "strategy": "few_shot",
+  "wording": 2,
+  "k_shot": 4,
+  "prompt_template": "Below are example tweets labeled for irony.\n\n{examples}\n\nNow label this tweet. Reply with only one word, either ironic or literal.\nTweet: {tweet}\nLabel:"
+}

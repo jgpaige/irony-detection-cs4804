@@ -1,0 +1,29 @@
+{
+  "accuracy": 0.46683673469387754,
+  "macro_f1": 0.4117072610294118,
+  "precision_irony": 0.42496493688639553,
+  "recall_irony": 0.9742765273311897,
+  "f1_irony": 0.591796875,
+  "precision_non_irony": 0.8873239436619719,
+  "recall_non_irony": 0.1331923890063425,
+  "f1_non_irony": 0.23161764705882354,
+  "compliance": 1.0,
+  "confusion_matrix": [
+    [
+      63,
+      410
+    ],
+    [
+      8,
+      303
+    ]
+  ],
+  "n": 784,
+  "run": "llm_definition_v2",
+  "approach": "LLM (definition, wording 2)",
+  "model": "unsloth/Meta-Llama-3.1-8B-Instruct",
+  "strategy": "definition",
+  "wording": 2,
+  "k_shot": 0,
+  "prompt_template": "Definition: Irony is when the intended meaning of a statement differs from, and is often the opposite of, its literal meaning, for example praising something in order to criticize it.\nApply the definition above to this tweet. Reply with only one word, either ironic or literal.\n\nTweet: {tweet}"
+}

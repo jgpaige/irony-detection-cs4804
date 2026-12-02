@@ -1,0 +1,29 @@
+{
+  "accuracy": 0.5829081632653061,
+  "macro_f1": 0.5809916065482796,
+  "precision_irony": 0.49830508474576274,
+  "recall_irony": 0.9453376205787781,
+  "f1_irony": 0.6526082130965594,
+  "precision_non_irony": 0.9760479041916168,
+  "recall_non_irony": 0.34460887949260044,
+  "f1_non_irony": 0.509375,
+  "compliance": 0.9655612244897959,
+  "confusion_matrix": [
+    [
+      163,
+      296
+    ],
+    [
+      4,
+      294
+    ]
+  ],
+  "n": 784,
+  "run": "llm_few_shot_v1",
+  "approach": "LLM (few_shot, wording 1)",
+  "model": "unsloth/Meta-Llama-3.1-8B-Instruct",
+  "strategy": "few_shot",
+  "wording": 1,
+  "k_shot": 4,
+  "prompt_template": "Classify each tweet as ironic or literal. Answer with exactly one word: ironic or literal.\n\n{examples}\n\nTweet: {tweet}\nLabel:"
+}

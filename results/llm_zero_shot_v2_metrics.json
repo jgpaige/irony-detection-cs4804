@@ -1,0 +1,29 @@
+{
+  "accuracy": 0.6568877551020408,
+  "macro_f1": 0.6558524951575292,
+  "precision_irony": 0.5406976744186046,
+  "recall_irony": 0.8971061093247589,
+  "f1_irony": 0.6747279322853688,
+  "precision_non_irony": 0.8805970149253731,
+  "recall_non_irony": 0.4989429175475687,
+  "f1_non_irony": 0.6369770580296896,
+  "compliance": 1.0,
+  "confusion_matrix": [
+    [
+      236,
+      237
+    ],
+    [
+      32,
+      279
+    ]
+  ],
+  "n": 784,
+  "run": "llm_zero_shot_v2",
+  "approach": "LLM (zero_shot, wording 2)",
+  "model": "unsloth/Meta-Llama-3.1-8B-Instruct",
+  "strategy": "zero_shot",
+  "wording": 2,
+  "k_shot": 0,
+  "prompt_template": "Read this tweet and decide whether the author is being ironic. Reply with only one word, either ironic or literal.\n\nTweet: {tweet}"
+}
