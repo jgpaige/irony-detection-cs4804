@@ -1,0 +1,28 @@
+{
+  "accuracy": 0.6288265306122449,
+  "macro_f1": 0.6145272068327546,
+  "precision_irony": 0.531055900621118,
+  "recall_irony": 0.5498392282958199,
+  "f1_irony": 0.5402843601895735,
+  "precision_non_irony": 0.696969696969697,
+  "recall_non_irony": 0.6807610993657506,
+  "f1_non_irony": 0.6887700534759358,
+  "compliance": 1.0,
+  "confusion_matrix": [
+    [
+      322,
+      151
+    ],
+    [
+      140,
+      171
+    ]
+  ],
+  "n": 784,
+  "run": "logreg",
+  "approach": "TF-IDF + linguistic feature ablation + Logistic Regression",
+  "selected_configuration": "D_full_hybrid",
+  "C": 1,
+  "validation_macro_f1": 0.6450261780104712,
+  "seed": 42
+}
