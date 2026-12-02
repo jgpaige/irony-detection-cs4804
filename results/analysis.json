@@ -1,0 +1,50 @@
+{
+  "mcnemar_best_two_approaches": {
+    "run_a": "bertweet",
+    "run_b": "llm_definition_v1",
+    "only_a_correct": 112,
+    "only_b_correct": 92,
+    "p_value": 0.18329354783284507,
+    "significant_at_0.05": false
+  },
+  "llm_stability": {
+    "model": "unsloth/Meta-Llama-3.1-8B-Instruct",
+    "n_tweets": 784,
+    "prompts": [
+      "llm_zero_shot_v1",
+      "llm_zero_shot_v2",
+      "llm_definition_v1",
+      "llm_definition_v2",
+      "llm_few_shot_v1",
+      "llm_few_shot_v2"
+    ],
+    "all_prompts_agree": 0.3596938775510204,
+    "fleiss_kappa_all_prompts": 0.29042923409525023,
+    "per_strategy": {
+      "zero_shot": {
+        "wordings_agree": 0.7168367346938775,
+        "fleiss_kappa": 0.4335665701174862
+      },
+      "definition": {
+        "wordings_agree": 0.4885204081632653,
+        "fleiss_kappa": -0.13366905203639898
+      },
+      "few_shot": {
+        "wordings_agree": 0.8303571428571429,
+        "fleiss_kappa": 0.46994174401935773
+      }
+    }
+  },
+  "llm_instability_vs_supervised_errors": {
+    "n_unstable": 502,
+    "n_stable": 282,
+    "irony_share_unstable": 0.2549800796812749,
+    "irony_share_stable": 0.648936170212766,
+    "supervised_error_rates": {
+      "bertweet": {
+        "error_on_unstable": 0.20916334661354583,
+        "error_on_stable": 0.1276595744680851
+      }
+    }
+  }
+}

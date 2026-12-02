@@ -1,0 +1,32 @@
+{
+  "accuracy": 0.8201530612244898,
+  "macro_f1": 0.819128727451221,
+  "precision_irony": 0.7053140096618358,
+  "recall_irony": 0.9389067524115756,
+  "f1_irony": 0.8055172413793104,
+  "precision_non_irony": 0.9486486486486486,
+  "recall_non_irony": 0.7420718816067653,
+  "f1_non_irony": 0.8327402135231317,
+  "compliance": 1.0,
+  "confusion_matrix": [
+    [
+      351,
+      122
+    ],
+    [
+      19,
+      292
+    ]
+  ],
+  "n": 784,
+  "run": "bertweet",
+  "approach": "fine-tuned BERTweet",
+  "model": "vinai/bertweet-base",
+  "validation_macro_f1": 0.7664091626531067,
+  "epochs": 3,
+  "learning_rate": 2e-05,
+  "batch_size": 16,
+  "max_length": 128,
+  "weight_decay": 0.01,
+  "seed": 42
+}
