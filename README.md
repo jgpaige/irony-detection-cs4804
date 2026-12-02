@@ -5,10 +5,10 @@ the TweetEval irony dataset (Barbieri et al., 2020) and are scored on the same t
 
 | # | Approach | File | Owner |
 |---|---|---|---|
-| 1 | TF-IDF + Logistic Regression | `1_logreg.py` | |
-| 2 | Fine-tuned DistilBERT | `2_distilbert.py` | |
-| 3 | Fine-tuned BERTweet | `3_bertweet.py` | |
-| 4 | LLM prompting (zero-shot / few-shot / definition) | `4_llm_prompting.py` | |
+| 1 | TF-IDF + Logistic Regression | `1_logreg.py` | Harin Kellampalli |
+| 2 | Fine-tuned DistilBERT | `2_distilbert.py` | Rushil Nagulapati |
+| 3 | Fine-tuned BERTweet | `3_bertweet.py` | Anson Jiang |
+| 4 | LLM prompting (zero-shot / few-shot / definition) | `4_llm_prompting.py` | Joshua Paige |
 
 Put your name in the Owner column and on the `Owner:` line at the top of your file.
 
